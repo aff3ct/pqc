@@ -138,6 +138,7 @@ int main(int argc, char **argv, char **env)
     cout << "Error sum : " << error_sum << endl;
 
     tools::Stats::show(seq.get_modules_per_types(), true, throughput);
+    return error_sum == 0 ? 0 : 1;
 
     /* ************************************************************************* */
     /* ************************************************************************* */

@@ -4,6 +4,7 @@
 #include <Tools/tools.hpp>
 #include <Tools/codes.hpp>
 #include <Tools/tools_fq.hpp>
+#include <Tools/MLKEM/q_ml_kem.hpp>
 
 
 #include <Tools/ClassicMcEliece/CM_secret_key.hpp>
@@ -31,6 +32,7 @@
 #include <Modules/Bike_Decoder/Bike_Decoder.hpp>
 #include <Modules/HQC_Encoder/HQC_Encoder.hpp>
 #include <Modules/HQC_Decoder/HQC_Decoder.hpp>
+#include <Modules/MLKEM/MLKEM.hpp>
 
 #endif
 
